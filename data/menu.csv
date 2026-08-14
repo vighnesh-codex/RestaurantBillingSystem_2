@@ -1,0 +1,15 @@
+id,name,category,price,available
+1,Paneer Butter Masala,Main Course,220.00,true
+2,Dal Makhani,Main Course,180.00,true
+3,Veg Biryani,Main Course,190.00,true
+4,Chicken Biryani,Main Course,250.00,true
+5,Butter Naan,Breads,40.00,true
+6,Tandoori Roti,Breads,25.00,true
+7,Gulab Jamun,Desserts,80.00,true
+8,Ice Cream,Desserts,70.00,true
+9,Masala Papad,Starters,50.00,true
+10,Veg Spring Roll,Starters,140.00,true
+11,Chicken Tikka,Starters,220.00,true
+12,Sweet Lassi,Beverages,60.00,true
+13,Masala Chai,Beverages,30.00,true
+14,Mineral Water,Beverages,20.00,true
